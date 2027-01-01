@@ -1,0 +1,9 @@
+# PyTorch CUDA 12.8 (required for RTX 50 series / Blackwell sm_120):
+# .venv\Scripts\pip install torch --index-url https://download.pytorch.org/whl/cu128
+transformers>=4.51.0
+peft>=0.15.0
+accelerate>=1.5.0
+modelscope>=1.25.0
+safetensors>=0.4.5
+tqdm>=4.66.0
+rich>=13.7.0
